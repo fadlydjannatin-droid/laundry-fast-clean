@@ -68,10 +68,10 @@ function renderServices() {
   services.forEach(function (service) {
     grid.innerHTML += `
       <div class="service-card">
-        <i class="${service.icon} service-icon"></i>
+        <i class="${service.icon}"></i>
         <h3>${service.name}</h3>
         <p>${service.desc}</p>
-        <span class="service-price">${formatRupiah(service.price)} / ${service.unit}</span>
+        <span class="price">${formatRupiah(service.price)} / ${service.unit}</span>
       </div>
     `;
   });
@@ -114,14 +114,6 @@ function calculate() {
     return 0;
   }
 
-  if (total === 0) {
-    if (document.getElementById("quantityInput").value === "") {
-      document.getElementById("errorMsg").innerText =
-        "Isi Berat atau Jumlah sebelum memesan.";
-    }
-    return;
-  }
-
   errorMsg.innerText = "";
 
   const service = services.find(function (s) {
@@ -143,8 +135,10 @@ function calculate() {
 function orderWhatsApp() {
   const total = calculate();
   if (total === 0) {
-    document.getElementById("errorMsg").innerText =
-      "Isi Berat atau Jumlah sebelum memesan.";
+    if (document.getElementById("quantityInput").value === "") {
+      document.getElementById("errorMsg").innerText =
+        "Isi Berat atau Jumlah sebelum memesan.";
+    }
     return;
   }
 
