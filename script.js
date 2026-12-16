@@ -165,3 +165,14 @@ function orderWhatsApp() {
 }
 
 renderServices();
+
+function limitQuantity(input) {
+  let value = input.value.replace(",", "."); // Ganti koma dengan titik
+  value = value.replace(/[^0-9.]/g, ""); // Hanya angka dan titik
+  const parts = value.split(".");
+  if (parts.length > 1) {
+    value = parts[0] + "." + parts.slice(1).join("").slice(0, 1); // Hanya satu titik
+  }
+
+  input.value = value;
+}

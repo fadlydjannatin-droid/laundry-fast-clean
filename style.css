@@ -188,6 +188,15 @@ section h2 {
 }
 
 .calc-box select,
+.calc-box #quantityInput {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--primary);
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #fff;
+  color: var(--text);
+}
 .calc-box input[type="number"] {
   width: 100%;
   padding: 0.7rem 1rem;
