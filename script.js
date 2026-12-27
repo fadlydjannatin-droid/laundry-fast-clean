@@ -5,7 +5,7 @@ const services = [
     name: "Cuci Kiloan",
     price: 7000,
     unit: "kg",
-    icon: "fas fa-tshirt",
+    icon: "fas fa-soap",
     desc: "Cuci bersih dan dikeringkan, dilipat rapi",
   },
   {
@@ -13,7 +13,7 @@ const services = [
     name: "Cuci + Setrika",
     price: 9000,
     unit: "kg",
-    icon: "fas fa-shirt",
+    icon: "fas fa-temperature-high",
     desc: "Cuci bersih, dikeringkan, dan disetrika rapi",
   },
   {
@@ -30,7 +30,7 @@ const services = [
     price: 25000,
     unit: "pcs",
     icon: "fas fa-bed",
-    desc: "Cuci bersih dan dikeringkan, dilipat rapi",
+    desc: "Cuci selimut tebal sampai bersih dan lembut",
   },
 ];
 
